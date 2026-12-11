@@ -36,3 +36,41 @@ console.log(sum); // 24
 
 sum /= 4;
 console.log(sum); // 6
+
+//--------------------------------------------------------------------------------
+
+// 3. Comparison Operations
+
+console.log(5 == "5");  // true
+console.log(5 === "5"); // false
+
+/*
+   ==	   Equal (loose)	   5 == "5"	   true
+   ===	Strict equal	   5 === "5"	false
+   !=	   Not equal	      5 != 3	   true
+   !==	Strict not equal	5 !== "5"	true
+   >	   Greater than	   10 > 5	   true
+   <	   Less than	      10 < 5	   false
+   >=	   Greater or equal	10 >= 10	   true
+   <=	   Less or equal     5 <= 10	   true
+
+   - == checks value after possible type conversion.
+   - === checks both value and data type.
+*/
+
+//------------------------------------------------------------------------------------------
+
+// 4. Logical Operations
+
+let age = 23;
+let hasID = true;
+
+console.log(age >= 18 && hasID); // true
+console.log(age >= 18 || hasID); // true
+console.log(!hasID);             // false
+
+/*
+   &&     AND   Both conditions must be True 
+   ||     OR    At least one condition must be true 
+   !      NOT   Reverses the result 
+*/
