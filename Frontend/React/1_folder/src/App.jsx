@@ -1,6 +1,11 @@
-function App (){
+import React from 'react'
 
-  return 'Hello'
+const App = () => {
+  return (
+    <div>
+      <h1>Hello </h1>
+    </div>
+  )
 }
 
 export default App
