@@ -1,11 +1,10 @@
 import React from 'react'
+import Card from './component/card'
 
 const App = () => {
   return (
     <div>
-      <h1>Hello 
-      </h1>
-      <h3>Section</h3>
+      <Card />
     </div>
   )
 }
