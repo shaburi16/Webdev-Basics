@@ -1,9 +1,10 @@
-import React from 'react'
+
 import Card from './component/card'
 
-const App = () => {
+function App() {
   return (
-    <div>
+    <div className="container">
+      <H1>HELLO</H1>
       <Card />
     </div>
   )
